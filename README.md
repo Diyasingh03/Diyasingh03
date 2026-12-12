@@ -32,7 +32,7 @@ I build machine-learning systems the way a painter mixes pigment - *precisely, a
 
 ### up next
 
-🌱 **latent garden** - feed it a song or a paragraph; a model maps what it hears onto L-system grammar parameters and grows a one-of-a-kind procedural tree in the browser. *(watch this space)*
+**gears turning ⚙️⚙**
 
 ### toolbox
 
